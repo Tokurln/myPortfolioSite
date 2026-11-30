@@ -17,15 +17,22 @@ export const profile = {
             name: 'Toku Rin', // ← キャラ名
             server: 'Meteor / Zeromus', // ← ワールド名（例: Mana / Tiamat）
             url: 'https://jp.finalfantasyxiv.com/lodestone/character/49662528/', // ← キャラページURL（例: https://jp.finalfantasyxiv.com/lodestone/character/12345678/）
-            color: '#3b6fd4',
+            color: '#8b0000',
         },
         {
             game: 'AION2',
             name: 'tokurin', // ← キャラ名
             server: '天族 ネザカン', // ← サーバー名
             url: 'https://aion2.plaync.com/ja-jp/characters/1502/DnU27YOmcowuQ9RiKardz8kbVOq6aO293sy3FxZm6os%3D?region=as', // ← キャラページURL
-            color: '#b8892f',
+            color: '#00ffff',
         },
+        {
+            game: 'Steam',
+            name: 'トクリン', // ← キャラ名
+            server: '', // ← サーバー名
+            url: 'https://steamcommunity.com/profiles/76561199238191367/', // ← キャラページURL
+            color: '#191970',
+        }
     ],
 
     // Contact セクション
